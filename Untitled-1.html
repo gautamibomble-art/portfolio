@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gautami Bhavsar |  Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particle Background -->
+<canvas id="particle-canvas"></canvas>
+
+<header>
+  <div class="header-container">
+    <h1 class="logo">Gautami Bhavsar</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="horizotal-wrapper">
+
+  <!-- Home Section -->
+  <section class="panel home" id="home">
+     <div class="layer layer-mid"></div>
+     <div class="layer layer-back"></div>
+     <div class="layervlayer-front">
+    <h1> Hi, Iam Gautami</h1>
+      <h3>Creative Developer & Digital Architect</h3>
+     </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="panel about" id="about">
+    <div class="glass">
+      <h2>About Me</h2>
+      <p>I build immersive web experiences using layered parallax, interactive 3D cards, and responsive design. Every project is designed with depth and motion in mind.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="panel skills" id="skills">
+    <h2>Skills</h2>
+    <div class="bento-grid">
+      <div class="bento big">HTML5 Architecture</div>
+      <div class="bento">CSS3 / Flex & Grid</div>
+      <div class="bento">JavaScript / DOM</div>
+      <div class="bento big">Responsive Design</div>
+      <div class="bento">UI Animation</div>
+      <div class="bento">Local Storage / API</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="panel projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>VisionBoard 4D</h3>
+        <p>Interactive goal planner with multi-layer 3D card effect.</p>
+      </div>
+      <div class="project-card">
+        <h3>SmartBudget Pro</h3>
+        <p>Financial dashboard with depth, hover, and ambient animation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="panel contact" id="contact">
+    <div class="glass">
+      <h2>Contact / Feedback</h2>
+      <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="formMessage"></p>
+      </form>
+      <div class="feedback-display">
+        <h3>Submitted Feedback</h3>
+        <div id="feedbackList"></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Gautami Bhavsar |  Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>

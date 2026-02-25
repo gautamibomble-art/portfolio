@@ -1,0 +1,89 @@
+/* Base */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: #423b5e;
+  color: white;
+}
+
+/* Horizontal scroll wrapper */
+.horizontal-wrapper {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+}
+
+/* Each panel */
+.panel {
+  flex: 0 0 100vw;
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Layers for parallax */
+.layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+.layer-back { z-index: 1; }
+.layer-mid { z-index: 2; }
+.layer-front { z-index: 3; text-align: center; }
+
+/* Glass panels */
+.glass {
+  background: rgba(252, 250, 250, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  position: relative;
+  z-index: 4;
+}
+
+
+/* Header */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(57, 58, 51, 0.9);
+  padding: 20px 50px;
+  z-index: 100;
+}
+header nav ul { display: flex; gap: 25px; list-style: none; margin: 0; padding: 0; }
+header nav a { color: white; text-decoration: none; transition: color 0.3s; }
+header nav a:hover { color: #ff4d6d; }
+
+/* Skills */
+.bento-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.bento { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; transition: transform 0.4s, box-shadow 0.4s; }
+.bento.big { grid-column: span 2; }
+.bento:hover { transform: rotateX(10deg) rotateY(10deg) translateZ(15px); background: rgba(255,255,255,0.2); }
+
+/* Projects 3D cards */
+.projects { display: flex; gap: 30px; }
+.project-card { flex: 1 1 400px; background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; transition: transform 0.4s, box-shadow 0.4s; }
+.project-card:hover { transform: rotateY(15deg) scale(1.05) translateZ(20px); box-shadow: 0 20px 40px rgba(255,77,205,0.5); }
+
+/* Form */
+form { max-width: 400px; display: flex; flex-direction: column; }
+input, textarea { margin-bottom: 15px; padding: 12px; border-radius: 8px; border: none; background: rgba(255,255,255,0.1); color: white; }
+button { padding: 12px; border-radius: 8px; border: none; background: #ff4d6d; color: white; font-weight: bold; cursor: pointer; }
+button:hover { background: #ff00aa; }
+
+/* Footer */
+footer { text-align: center; padding: 25px; background: rgba(15,15,15,0.9); }
+
+/* Particle Canvas */
+#particle-canvas { position: fixed; top:0; left:0; width:100%; height:100%; z-index:0; }
+
+/* Mouse Glow */
+.mouse-glow { position: fixed; pointer-events: none; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle, #ff4d6d 0%, transparent 60%); transform: translate(-50%,-50%); z-index: 10; animation: fadeOut 0.5s forwards; }
+@keyframes fadeOut { from {opacity:1;} to {opacity:0; transform: translate(-50%, -50%) scale(2);} }
